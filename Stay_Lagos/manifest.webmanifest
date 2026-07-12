@@ -1,0 +1,17 @@
+{
+  "name": "Stay Lagos",
+  "short_name": "Stay Lagos",
+  "description": "Verified stays. Arrive with certainty.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f9",
+  "theme_color": "#ff385c",
+  "icons": [
+    {
+      "src": "assets/logo/app-icon.svg",
+      "sizes": "1024x1024",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
